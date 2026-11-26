@@ -1,12 +1,12 @@
+import { GameProvider } from '@/providers'
+
 function App() {
   return (
-    <>
-      <h1>App</h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium nihil autem porro laudantium quis
-        explicabo.
-      </p>
-    </>
+    <main>
+      <GameProvider>
+        <h1>App</h1>
+      </GameProvider>
+    </main>
   )
 }
 
