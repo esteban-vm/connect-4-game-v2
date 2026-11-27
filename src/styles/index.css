@@ -7,6 +7,10 @@
   }
 
   body {
-    @apply relative h-fit min-h-full bg-mist-900 py-2;
+    @apply h-fit min-h-full bg-mist-900;
+  }
+
+  #root {
+    @apply flex h-full min-h-screen items-center justify-center bg-[url(/background.webp)] bg-cover bg-center bg-no-repeat;
   }
 }
