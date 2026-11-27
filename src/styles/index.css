@@ -7,6 +7,6 @@
   }
 
   body {
-    @apply relative h-full bg-mist-900;
+    @apply relative h-fit min-h-full bg-mist-900 py-2;
   }
 }
