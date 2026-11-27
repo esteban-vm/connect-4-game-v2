@@ -1,11 +1,8 @@
 @import 'tailwindcss';
+@import 'tw-glass';
 
 @layer base {
   body {
-    @apply bg-slate-900;
-  }
-
-  main {
-    @apply flex h-screen flex-col items-center justify-center;
+    @apply bg-mist-900;
   }
 }
