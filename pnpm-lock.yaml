@@ -72,9 +72,6 @@ importers:
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
-      tw-glass:
-        specifier: ^0.0.5
-        version: 0.0.5(tailwindcss@4.3.5)
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -1130,11 +1127,6 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  tw-glass@0.0.5:
-    resolution: {integrity: sha512-RCKkxzWRSSiN0LVTtjpE8p4zwpQ+VfMCNtFZIhHoYJmdZG5k/wK8dg5ncUMbL0e1gDawVtGAR+pTF7tTG4Kyhw==}
-    peerDependencies:
-      tailwindcss: '>=4.0.0-0'
-
   type-check@0.4.0:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
@@ -2157,10 +2149,6 @@ snapshots:
 
   tslib@2.9.1:
     optional: true
-
-  tw-glass@0.0.5(tailwindcss@4.3.5):
-    dependencies:
-      tailwindcss: 4.3.5
 
   type-check@0.4.0:
     dependencies:
