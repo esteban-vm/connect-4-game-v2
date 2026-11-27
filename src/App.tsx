@@ -1,10 +1,11 @@
-import { GameProvider } from '@/providers'
+import { Board } from './components'
+import { GameProvider } from './providers'
 
 function App() {
   return (
-    <main>
+    <main className='flex h-fit min-h-screen bg-fixed bg-center bg-cover bg-[url(/background.webp)] bg-no-repeat flex-col items-center justify-center p-4'>
       <GameProvider>
-        <h1>App</h1>
+        <Board />
       </GameProvider>
     </main>
   )
