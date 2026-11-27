@@ -12,7 +12,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
 
   const makeMove = (position: Position) => {
     if (board[position] !== 0 || gameState !== 'playing') return
-    navigator.vibrate?.(10)
+    navigator.vibrate(10)
 
     const newBoard = board.map((previousPlayer, previousPosition) =>
       previousPosition === position ? player : previousPlayer
