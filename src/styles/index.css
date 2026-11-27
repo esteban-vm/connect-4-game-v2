@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-@import 'tw-glass';
 
 @layer base {
   html {
@@ -11,6 +10,6 @@
   }
 
   #root {
-    @apply flex h-full min-h-screen items-center justify-center bg-[url(/background.webp)] bg-cover bg-center bg-no-repeat;
+    @apply flex h-full min-h-svh items-center justify-center bg-[url(/background.webp)] bg-cover bg-center bg-no-repeat;
   }
 }
