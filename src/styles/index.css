@@ -2,7 +2,11 @@
 @import 'tw-glass';
 
 @layer base {
+  html {
+    @apply h-full;
+  }
+
   body {
-    @apply bg-mist-900;
+    @apply relative h-full bg-mist-900;
   }
 }
