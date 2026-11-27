@@ -1,14 +1,14 @@
-import { Board } from './components'
-import { GameProvider } from './providers'
+import { Board } from '@/components'
+import { GameProvider } from '@/providers'
 
 function App() {
   return (
-    <main className='flex absolute inset-0 bg-fixed bg-center bg-cover bg-[url(/background.webp)] bg-no-repeat flex-col items-center justify-center p-4'>
+    <main className='grow p-4'>
       <GameProvider>
-        <div className='text-center landscape:max-w-[30vw] text-white w-full max-w-lg space-y-1'>
-          <header className='rounded-2xl glass glass-surface glass-strength-5 py-1 lg:py-1.5'>Header</header>
+        <div className='mx-auto w-full max-w-lg space-y-1 text-center text-white landscape:max-w-[30vw]'>
+          <header className='rounded-2xl py-1 glass-surface glass glass-strength-5 lg:py-1.5'>Header</header>
           <Board />
-          <footer className='rounded-2xl glass glass-surface glass-strength-5 py-1 lg:py-1.5'>Footer</footer>
+          <footer className='rounded-2xl py-1 glass-surface glass glass-strength-5 lg:py-1.5'>Footer</footer>
         </div>
       </GameProvider>
     </main>
