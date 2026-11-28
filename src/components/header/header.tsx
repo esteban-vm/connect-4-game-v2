@@ -1,7 +1,9 @@
 import { useGameContext } from '@/hooks'
+import clsx from 'clsx'
 
 export function Header() {
   const { player, winner, gameState } = useGameContext()
+  const isWin = gameState === 'win'
 
   let label: string
 
@@ -17,6 +19,16 @@ export function Header() {
   }
 
   return (
-    <header className='glass mx-auto w-full max-w-3/4 py-1 text-lg font-semibold uppercase lg:py-1.5'>{label}</header>
+    <header className='glass mx-auto w-full max-w-3/4 py-1 lg:py-1.5'>
+      <span
+        className={clsx(
+          'text-lg font-semibold uppercase',
+          isWin ? 'motion-safe:animate-pulse' : 'animate-none',
+          isWin && { 'text-red-400': winner === 1, 'text-blue-400': winner === 2 }
+        )}
+      >
+        {label}
+      </span>
+    </header>
   )
 }
