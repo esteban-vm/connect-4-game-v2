@@ -16,5 +16,7 @@ export function Header() {
       label = 'Game is a Draw!'
   }
 
-  return <header className='glass py-1 lg:py-1.5'>{label}</header>
+  return (
+    <header className='glass mx-auto w-full max-w-3/4 py-1 text-lg font-semibold uppercase lg:py-1.5'>{label}</header>
+  )
 }
