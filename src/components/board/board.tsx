@@ -1,18 +1,14 @@
 import { useGameContext } from '@/hooks'
+import type { Position } from '@/types/game'
+import { Cell } from './cell'
 
 export function Board() {
   const { board } = useGameContext()
 
   return (
     <div className='glass grid aspect-square grid-cols-4 grid-rows-4 gap-2.5 p-2.5 lg:gap-3.5 lg:p-3.5'>
-      {board.map((_, index) => (
-        <button
-          className='cursor-pointer rounded-full bg-white/60 text-black transition-all hover:bg-white/40 enabled:active:translate-y-px'
-          key={crypto.randomUUID()}
-          type='button'
-        >
-          {index + 1}
-        </button>
+      {board.map((player, position) => (
+        <Cell key={crypto.randomUUID()} position={position as Position} player={player} />
       ))}
     </div>
   )
