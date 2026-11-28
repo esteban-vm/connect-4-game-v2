@@ -1,4 +1,4 @@
-import { Board, Header } from '@/components'
+import { Board, Footer, Header } from '@/components'
 import { GameProvider } from '@/providers'
 
 function App() {
@@ -8,6 +8,7 @@ function App() {
         <div className='mx-auto w-full max-w-lg space-y-1.5 text-center text-white landscape:max-w-[30vw]'>
           <Header />
           <Board />
+          <Footer />
         </div>
       </GameProvider>
     </main>
