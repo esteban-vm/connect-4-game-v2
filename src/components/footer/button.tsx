@@ -7,7 +7,7 @@ export function Button() {
   return (
     <button
       type='button'
-      className='cursor-pointer rounded-lg px-4 py-2 font-semibold uppercase ring ring-white/50 hover:opacity-90'
+      className='cursor-pointer rounded-lg px-4 py-2 font-semibold uppercase ring ring-white/50 select-none hover:opacity-90'
       onClick={isPlaying ? suggest : restart}
     >
       {isPlaying ? '💡 Suggest' : '🏁 Restart'}
