@@ -1,6 +1,6 @@
 # Connect 4 Game
 
-[Link](https://connect-4-game-six.vercel.app/ 'Click to enter')
+[Link](https://connect-4-game-v2.vercel.app/ 'Click to enter')
 
 ## Main dependencies:
 
